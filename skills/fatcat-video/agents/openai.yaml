@@ -1,0 +1,4 @@
+interface:
+  display_name: "FatCat · 肥波视频工坊"
+  short_description: "普通人听得懂的 AI 实测、会表演的肥波、1.2 倍速人声与连续分镜"
+  default_prompt: "用 $fatcat-video 继续肥波视频。先讲实际用途、免费条件与接入办法，让肥波持续和道具互动，以只加速一次的 1.2 倍速配音编排分镜。"
