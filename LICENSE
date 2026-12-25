@@ -1,0 +1,13 @@
+文档许可说明（CC BY 4.0）
+
+本仓库的文档内容（包括 README、docs/、experience/、prompts/、templates/、skills/ 下的文字说明）采用知识共享署名 4.0 国际许可协议（Creative Commons Attribution 4.0 International，CC BY 4.0）授权。
+
+你可以在遵守下列条件的前提下自由分享与改编本仓库文档，包括商业用途：
+- 署名：给出适当的署名、提供许可协议链接，并标明是否作了修改；
+- 不得附加额外限制：不得使用法律术语或技术措施限制他人行使许可协议赋予的权利。
+
+许可协议全文：https://creativecommons.org/licenses/by/4.0/legalcode.zh-Hans
+
+不适用本许可的内容：
+- 代码与脚本，见 LICENSE-CODE（MIT）；
+- 肥波角色形象、个人配音、未公开素材及第三方品牌资产，未经权利人许可不得使用。
